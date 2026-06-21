@@ -1,0 +1,6 @@
+{
+  "name": "해양구조대",
+  "description": "해변 쓰레기를 줍고 인증하는 게이미피케이션 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
